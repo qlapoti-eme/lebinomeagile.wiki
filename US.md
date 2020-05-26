@@ -1,4 +1,4 @@
-# Le téléphone des Voisins
+# Le Binôme Agile
 
 > malgré la distanciation physique, il est possible de s'engager et de rendre service!
 
